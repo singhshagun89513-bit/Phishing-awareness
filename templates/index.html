@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Awareness</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a> | 
+        <a href="/quiz">Quiz</a>
+    </nav>
+
+    <h1>Spot the Fake!</h1>
+    <form method="POST" action="/check">
+        <select name="site">
+            {% for s in sites %}
+                <option value="{{ s.url }}">{{ s.url }}</option>
+            {% endfor %}
+        </select>
+        <button type="submit">Check</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing Quiz</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <a href="/">Home</a> | 
+        <a href="/quiz">Quiz</a>
+    </nav>
+
+    <h1>Phishing Awareness Quiz</h1>
+    <p>Which of these sites looks suspicious?</p>
+    <form method="POST" action="/quiz">
+        <input type="radio" name="answer" value="real"> https://www.google.com <br>
+        <input type="radio" name="answer" value="phishing"> http://googIe-login.com <br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
